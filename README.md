@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I'm Black578Eve 👋
 
-<!--
-**Black578Eve/Black578Eve** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Nigerian Computer Science Student | Aspiring Data Scientist
 
-Here are some ideas to get you started:
+I am on a journey to become the best version of myself. I learn by building Ecommerce projects and sharing my work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+My 7 Steps - Every Project
+**Forecasting, Classification, Clustering, Time Series, Training, Testing, Metrics**
+
+### My Projects
+- 📈 **Viju Milk Forecast** - Forecasting Sales
+- 🛒 **Customer Buy Again** - Classification - Will they buy again?
+- 👥 **Customer Clustering** - Clustering - Group customers with KMeans
+- 📅 **Sales Time Series** - Time Series - Sales over time
+
+### Tools I Use
+Python | Pandas | Scikit-learn | Decision Tree | KMeans | Gradient Boosting | XGBoost
+
+### My Goal
+To keep practicing, keep posting, and become a Data Scientist.
 -->
