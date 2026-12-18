@@ -3,6 +3,7 @@ Hi, I'm Black578Eve 👋
 Nigerian Computer Science Student | Aspiring Data Scientist
 
 I am on a journey to become the best version of myself. I learn by building Ecommerce projects and sharing my work.
+I prefer regression models to classification models because regression gives an exact number for planning, not just Yes or No.
 
 My 7 Steps - Every Project
 **Forecasting, Classification, Clustering, Time Series, Training, Testing, Metrics**
@@ -12,9 +13,11 @@ My 7 Steps - Every Project
 - 🛒 **Customer Buy Again** - Classification - Will they buy again?
 - 👥 **Customer Clustering** - Clustering - Group customers with KMeans
 - 📅 **Sales Time Series** - Time Series - Sales over time
+- 📈 **Coke Forecast** - Forecasting Coke sales based on price and hot weather. Live App: https://eve-coke-forecast-app-qk7vyveraswt4ve8fkdmux.streamlit.app/
+- 🛒 **Shop Assistant** - Classification, will customer buy again based on minutes and clicks. Added guardrails for unrealistic inputs.
 
 ### Tools I Use
-Python | Pandas | Scikit-learn | Decision Tree | KMeans | Gradient Boosting | XGBoost
+Python | Pandas | Scikit-learn | Decision Tree | KMeans | Gradient Boosting | XGBoost| Streamlit 
 
 ### My Goal
 To keep practicing, keep posting, and become a Data Scientist.
