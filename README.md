@@ -13,7 +13,7 @@ My 7 Steps - Every Project
 - 🛒 **Customer Buy Again** - Classification - Will they buy again?
 - 👥 **Customer Clustering** - Clustering - Group customers with KMeans
 - 📅 **Sales Time Series** - Time Series - Sales over time
-- 📈 **Coke Forecast** - Forecasting Coke sales based on price and hot weather. Live App: https://eve-coke-forecast-app-qk7vyveraswt4ve8fkdmux.streamlit.app/
+- 🧃**Coke Forecast** - Forecasting Coke sales based on price and hot weather. Live App: https://eve-coke-forecast-app-qk7vyveraswt4ve8fkdmux.streamlit.app/
 - 🛒 **Shop Assistant** - Classification, will customer buy again based on minutes and clicks. Added guardrails for unrealistic inputs.
 
 ### Tools I Use
