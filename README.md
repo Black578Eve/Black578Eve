@@ -14,7 +14,9 @@ My 7 Steps - Every Project
 - 👥 **Customer Clustering** - Clustering - Group customers with KMeans
 - 📅 **Sales Time Series** - Time Series - Sales over time
 - 🧃**Coke Forecast** - Forecasting Coke sales based on price and hot weather. Live App: https://eve-coke-forecast-app-qk7vyveraswt4ve8fkdmux.streamlit.app/
-- 🛒 **Shop Assistant** - Classification, will customer buy again based on minutes and clicks. Added guardrails for unrealistic inputs.
+- 🛒 **Shop Assistant** - Classification, will customer buy again based on minutes and clicks. Added guardrails for unrealistic inputs. 
+Live app 
+https://shop-assistant-79dsqg.streamlit.app/
 
 ### Tools I Use
 Python | Pandas | Scikit-learn | Decision Tree | KMeans | Gradient Boosting | XGBoost| Streamlit 
