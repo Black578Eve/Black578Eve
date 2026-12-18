@@ -2,7 +2,7 @@ Hi, I'm Black578Eve 👋
 
 Nigerian Computer Science Student | Aspiring Data Scientist
 
-I am on a journey to become the best version of myself. I learn by building Ecommerce projects and sharing my work.
+I am on a journey to become the best version of myself.Building Ecommerce projects and sharing my work.
 I prefer regression models to classification models because regression gives an exact number for planning, not just Yes or No.
 
 My 7 Steps - Every Project
