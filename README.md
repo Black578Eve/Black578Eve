@@ -17,6 +17,9 @@ My 7 Steps - Every Project
 - 🛒 **Shop Assistant** - Classification, will customer buy again based on minutes and clicks. Added guardrails for unrealistic inputs. 
 Live app 
 https://shop-assistant-79dsqg.streamlit.app/
+- 👥 Vendel's Customer Clustering - https://github.com/Black578Eve/Vendel-Customer-Clustering
+ KMeans clustering app that groups customers into Window Shopper, Regular & VIP by spending and visits. Silhouette Score: 0.78 | Live Demo 
+https://vendel-customer-clustering-4nlzjmtzsgsayjwh24ry74.streamlit.app/
 
 ### Tools I Use
 Python | Pandas | Scikit-learn | Decision Tree | KMeans | Gradient Boosting | XGBoost| Streamlit 
