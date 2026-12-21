@@ -20,6 +20,17 @@ https://shop-assistant-79dsqg.streamlit.app/
 - 👥 Vendel's Customer Clustering - https://github.com/Black578Eve/Vendel-Customer-Clustering
  KMeans clustering app that groups customers into Window Shopper, Regular & VIP by spending and visits. Silhouette Score: 0.78 | Live Demo 
 https://vendel-customer-clustering-4nlzjmtzsgsayjwh24ry74.streamlit.app/
+### ⚽ Football Clustering - Premier League
+
+- Clustered 8 Premier League teams from Sunday's matches (20 Dec 2026) using KMeans.
+
+**Matches:** Brighton 4-0 Ipswich, Arsenal 3-2 Man United, Forest 2-1 Everton, Sunderland 2-2 Crystal Palace
+- **Features:** Goals For, Goals Against, Points
+
+**Tools:** Python, Pandas, Scikit-learn, Plotly, Streamlit
+
+**GitHub:** https://github.com/Black578Eve/20th-December-Premier-League-Clustering-  
+**X Post:** https://x.com/BlackEve578/status/2134918256494321893
 
 ### Tools I Use
 Python | Pandas | Scikit-learn | Decision Tree | KMeans | Gradient Boosting | XGBoost| Streamlit 
