@@ -25,9 +25,8 @@ https://vendel-customer-clustering-4nlzjmtzsgsayjwh24ry74.streamlit.app/
 Clustered 8 Premier League teams from Sunday's matches (20 Dec 2026) using KMeans.
 Matches: Brighton 4-0 Ipswich, Arsenal 3-2 Man United, Forest 2-1 Everton, Sunderland 2-2 Crystal Palace
 Features Goals For, Goals Against, Points
-
-**GitHub:** https://github.com/Black578Eve/20th-December-Premier-League-Clustering-  
-**X Post:** https://x.com/BlackEve578/status/2134918256494321893
+GitHub: https://github.com/Black578Eve/20th-December-Premier-League-Clustering-  
+X Post: https://x.com/BlackEve578/status/2134918256494321893
 
 ### Tools I Use
 Python | Pandas | Scikit-learn | Decision Tree | KMeans | Gradient Boosting | XGBoost| Streamlit | Plotly 
