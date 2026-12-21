@@ -17,11 +17,11 @@ My 7 Steps - Every Project
 - 🛒 **Shop Assistant** - Classification, will customer buy again based on minutes and clicks. Added guardrails for unrealistic inputs. 
 Live app 
 https://shop-assistant-79dsqg.streamlit.app/
-- 👥 Vendel's Customer Clustering - https://github.com/Black578Eve/Vendel-Customer-Clustering
+- 👥 **Vendel's Customer Clustering** - https://github.com/Black578Eve/Vendel-Customer-Clustering
  KMeans clustering app that groups customers into Window Shopper, Regular & VIP by spending and visits. Silhouette Score: 0.78 | Live Demo 
 https://vendel-customer-clustering-4nlzjmtzsgsayjwh24ry74.streamlit.app/
 
-- ⚽ Football Clustering - Premier League
+- ⚽ **Football Clustering** - Premier League
 Clustered 8 Premier League teams from Sunday's matches (20 Dec 2026) using KMeans.
 Matches: Brighton 4-0 Ipswich, Arsenal 3-2 Man United, Forest 2-1 Everton, Sunderland 2-2 Crystal Palace
 Features Goals For, Goals Against, Points
