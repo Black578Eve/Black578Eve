@@ -24,9 +24,9 @@ https://vendel-customer-clustering-4nlzjmtzsgsayjwh24ry74.streamlit.app/
 - ⚽ Football Clustering - Premier League
 Clustered 8 Premier League teams from Sunday's matches (20 Dec 2026) using KMeans.
 
-**Matches:** Brighton 4-0 Ipswich, Arsenal 3-2 Man United, Forest 2-1 Everton, Sunderland 2-2 Crystal Palace
+Matches: Brighton 4-0 Ipswich, Arsenal 3-2 Man United, Forest 2-1 Everton, Sunderland 2-2 Crystal Palace
 
-**Features:** Goals For, Goals Against, Points
+Features Goals For, Goals Against, Points
 
 **Tools:** Python, Pandas, Scikit-learn, Plotly, Streamlit
 
