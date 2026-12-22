@@ -28,6 +28,15 @@ Features Goals For, Goals Against, Points
 GitHub: https://github.com/Black578Eve/20th-December-Premier-League-Clustering-  
 X Post: https://x.com/BlackEve578/status/2134918256494321893
 
+-**💸 Broke Forecast: Salary Survival Predictor**
+Forecasts how many days your salary will last and the exact date you'll be broke using `datetime`.
+Model:Decision Tree Regressor
+Metric: MAE
+Tech: Python, Streamlit, Scikit-learn
+Repo:View Project https://w2e4rz7op6apdrjdkvz3bq.streamlit.app/
+Git
+https://github.com/Black578Eve/-Broke-Forecast
+
 ### Tools I Use
 Python | Pandas | Scikit-learn | Decision Tree | KMeans | Gradient Boosting | XGBoost| Streamlit | Plotly 
 
