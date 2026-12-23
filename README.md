@@ -37,7 +37,7 @@ Repo:View Project https://w2e4rz7op6apdrjdkvz3bq.streamlit.app/
 Git
 https://github.com/Black578Eve/-Broke-Forecast
 
--🛍️ **Recommendation Engine**:A "People who bought this also bought..." system for e-commerce. Select a product from 12 categories (phone, laptop, shoes, rice, TV, wig, and more) and it recommends related products, ranked by how often they were bought together in a Plotly bar chart.Repo: View project
+- 🛍️ **Recommendation Engine**:A "People who bought this also bought..." system for e-commerce. Select a product from 12 categories (phone, laptop, shoes, rice, TV, wig, and more) and it recommends related products, ranked by how often they were bought together in a Plotly bar chart.Repo: View project
 https://recommendation-engine-mhew9lekfvx2gjejumu3rj.streamlit.app/
 
 ### Tools I Use
