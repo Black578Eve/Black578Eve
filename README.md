@@ -42,7 +42,8 @@ https://recommendation-engine-mhew9lekfvx2gjejumu3rj.streamlit.app/
 -👾 **Fraud Detection System** Can Machine Learning catch a fraudulent transaction using only the **Amount** and **Hour**? A Streamlit web app built with a Random Forest model to classify transactions as **Normal (0)** or **Fraud (1)**. 📌 Project Overview
 This project uses 40 sample transactions to train a machine learning model. 
 The model learns the pattern of normal and fraud transactions, then it is tested on hidden data it has never seen before.
-**Normal transactions:** mostly daytime, smaller amounts **Fraud transactions:** mostly night time, larger amounts
+**Normal transactions:** mostly daytime, smaller amounts **Fraud transactions:** mostly night time, larger amounts. Live 
+https://xuvctmdra2aktmrjmccjmf.streamlit.app/
 
 
 ### Tools I Use
