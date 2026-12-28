@@ -46,6 +46,11 @@ The model learns the pattern of normal and fraud transactions, then it is tested
 **Normal transactions:** mostly daytime, smaller amounts **Fraud transactions:** mostly night time, larger amounts. Live 
 https://xuvctmdra2aktmrjmccjmf.streamlit.app/
 
+- 🌐 **Website Traffic Forecast**
+Forecasts website visitors using Machine Learning regression. Built with Python, Pandas, Scikit-learn, Streamlit and Plotly Express. Evaluated with MAE and R² Score.
+View Project https://website-forecast-8xlg9dvg99uoytvjbzstbj.streamlit.app/
+
+
 
 ### Tools I Use
 Python | Pandas | Scikit-learn | Decision Tree | KMeans | Gradient Boosting | XGBoost| Streamlit | Plotly 
