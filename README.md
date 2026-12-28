@@ -49,7 +49,8 @@ https://xuvctmdra2aktmrjmccjmf.streamlit.app/
 - 🌐 **Website Traffic Forecast**
 Forecasts website visitors using Machine Learning regression. Built with Python, Pandas, Scikit-learn, Streamlit and Plotly Express. Evaluated with MAE and R² Score.
 View Project https://website-forecast-8xlg9dvg99uoytvjbzstbj.streamlit.app/ 
--🛒 **Can AI Predict a Product Return?**
+
+- 🛒 **Can AI Predict a Product Return?**
 An XGBoost Machine Learning app that predicts if a customer will return a product or keep it, using Price, Delivery Days, Rating and Previous Returns. It shows return probability with a progress bar, model metrics (Accuracy, Precision, Recall, F1 Score), and an extrapolation warning for safe input ranges.
 Tools: Python | Pandas | Scikit-learn | XGBoost | Streamlit
 View Project https://classification-project-dwpcyydrcnnyzpputvreqq.streamlit.app/
