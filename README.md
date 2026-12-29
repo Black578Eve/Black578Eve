@@ -55,6 +55,11 @@ An XGBoost Machine Learning app that predicts if a customer will return a produc
 Tools: Python | Pandas | Scikit-learn | XGBoost | Streamlit
 View Project https://classification-project-dwpcyydrcnnyzpputvreqq.streamlit.app/
 
+- 📉 **Customer Churn Prediction**
+Predicts if a customer will leave or stay using XGBoost.
+Features:Tenure, Monthly Charges, Support Tickets, Usage  
+Tech: Python, Streamlit, Plotly, XGBoost, Scikit-learn
+
 
 
 ### Tools I Use
