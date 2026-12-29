@@ -59,6 +59,8 @@ View Project https://classification-project-dwpcyydrcnnyzpputvreqq.streamlit.app
 Predicts if a customer will leave or stay using XGBoost.
 Features:Tenure, Monthly Charges, Support Tickets, Usage  
 Tech: Python, Streamlit, Plotly, XGBoost, Scikit-learn
+live 
+https://sncu42jm5884dqgfuybixz.streamlit.app/
 
 
 
