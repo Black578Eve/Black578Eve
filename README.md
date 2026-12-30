@@ -62,7 +62,11 @@ Tech: Python, Streamlit, Plotly, XGBoost, Scikit-learn
 live 
 https://sncu42jm5884dqgfuybixz.streamlit.app/
 
-
+- 🎧 **Hit Song DNA**
+Spotify audio features EDA + mood clustering dashboard.
+I grouped 20 popular tracks into **Chill, Balanced, and Party** moods using KMeans clustering on danceability, energy, and valence.
+Tracks include Calm Down (Rema), Essence (Wizkid ft. Tems), Last Last (Burna Boy), Blinding Lights, and Shape of You.
+Live https://hit-song-dna-4ef7gjmiverfxamqs63mat.streamlit.app/
 
 ### Tools I Use
 Python | Pandas | Scikit-learn | Decision Tree | KMeans | Gradient Boosting | XGBoost| Streamlit | Plotly 
