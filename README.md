@@ -68,6 +68,12 @@ I grouped 20 popular tracks into **Chill, Balanced, and Party** moods using KMea
 Tracks include Calm Down (Rema), Essence (Wizkid ft. Tems), Last Last (Burna Boy), Blinding Lights, and Shape of You.
 Live https://hit-song-dna-4ef7gjmiverfxamqs63mat.streamlit.app/
 
+- 💬 **Review Sentiment Checker**
+An NLP web app that reads a customer review and predicts if it is Positive, Negative, or Neutral, with a confidence percentage. Built with TF-IDF and Logistic Regression.
+Tech:Python · Streamlit · Scikit-learn
+[Live App] https://bos6vxgksvhynyrt6sbjdd.streamlit.app/ · 
+💻 [Code https://github.com/Black578Eve/Review-Sentiment-Checker-
+
 ### Tools I Use
 Python | Pandas | Scikit-learn | Decision Tree | KMeans | Gradient Boosting | XGBoost| Streamlit | Plotly 
 
